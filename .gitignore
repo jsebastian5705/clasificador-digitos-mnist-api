@@ -1,0 +1,35 @@
+#entornos virtuales
+.venv/
+venv/
+env/
+
+#caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+#jupyter
+.ipynb_checkpoints
+
+#variables de entorno
+.env
+
+#archivos del sistema
+.DS_Store
+Thumbs.db
+
+#logs
+logs/
+*.log
+
+
+# Modelos pesados 
+# models/*.keras
+# models/*.h5
+# models/*.pkl
+# models/*.joblib
+
+# Carpetas temporales
+tmp/
+temp/
