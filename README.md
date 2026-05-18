@@ -120,7 +120,7 @@ ingresar la imagen con extension tipo imagen - deje un .png en la ruta data para
 ![alt text](image-13.png)
 ![alt text](image-12.png)
 
-3. por medio de un reques programe un script que utiliza la imagen de prueba para consumir el endpoint de prediccion - archivo sample_request.py - se ejecuta con la api corriendo y se abre otra consola con la salida:
+3. por medio de un request programe un script que utiliza la imagen de prueba para consumir el endpoint de prediccion - archivo sample_request.py - se ejecuta con la api corriendo y se abre otra consola con la salida:
 ![alt text](image-14.png)
 
 casos de error manejados - imagen vacia, base64 invalido, base64 valido pero no imagen, modelo no disponible
