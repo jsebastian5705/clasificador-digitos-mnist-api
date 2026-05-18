@@ -53,9 +53,13 @@ clasificador_digitos_con_API/
 
 ###  Instalacion y activacion del entorno virtual
 python -m venv .venv
+
 windows - .venv\Scripts\Activate.ps1
+
 pip install --upgrade pip
+
 pip install -r requirements.txt
+
 
 ### Ejecutar la API
 
